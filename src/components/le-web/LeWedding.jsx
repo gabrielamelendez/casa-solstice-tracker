@@ -225,9 +225,9 @@ export default function LeWedding({ portal }) {
           <img className="lw-dress-frame lw-d-only" src={`${A}/marco-vestimenta.webp`} alt="" aria-hidden="true" />
           <img className="lw-dress-frame lw-m-only" src={`${A}/marco-vestimenta-m.webp`} alt="" aria-hidden="true" width="837" height="688" loading="lazy" />
           <div className="lw-dress-text">
-            <h2 className="lw-title lw-title-sm">Código de vestimenta</h2>
+            <h2 className="lw-title lw-title-sm">Código de Vestimenta</h2>
             <p className="lw-dress-kind">Formal Attire</p>
-            <p className="lw-dress-p1">Para las damas, sugerimos vestido largo, acorde con la elegancia y el carácter formal de la celebración.</p>
+            <p className="lw-dress-p1">Para las damas, sugerimos vestido largo, acorde con la elegancia<br /> y el carácter formal de la celebración.</p>
             <p>Para los caballeros, requerimos vestimenta formal con saco.</p>
             <p className="lw-dress-note"><em>Importante:</em> No se permiten chacabanas de ningún tipo.</p>
           </div>

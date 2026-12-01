@@ -35,7 +35,7 @@ export const PORTALS = {
       venue: "Casa de España · Salón Terraza del Mar",
       city: "Santo Domingo, República Dominicana",
       mapsUrl: "https://maps.app.goo.gl/zRWL5ycZiJFuBRSq6",
-      registry: { casaCuesta: "https://listaderegalos.casacuesta.com/Event/Lynette-Mota", amazon: "https://www.amazon.com/wedding/guest-view/2YLAUCR233M7I" },
+      registry: { casaCuesta: "https://casacuesta.myregistry.com/wedding-registry/lynette-mota-santo-domingo-de-guzm-n-distrito-nacional/5754087", amazon: "https://www.amazon.com/wedding/guest-view/2YLAUCR233M7I" },
       start: "20270320T220000Z", // 6:00 PM en RD (UTC-4)
       end: "20270321T060000Z",   // 2:00 AM
       dressCode: "Formal · vestido largo para las damas, saco para los caballeros",

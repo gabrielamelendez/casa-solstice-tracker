@@ -265,7 +265,7 @@ export default function LeWedding({ portal }) {
             <p className="lw-moments-sub">que nos esperan</p>
             <ol className="lw-timeline">
               {[
-                ["6:00 PM", "El comienzo de nuestro siempre", "Ceremonia"],
+                ["6:00 PM", "El comienzo de nuestro para siempre", "Ceremonia"],
                 ["9:00 PM", "A la mesa", "Cena y buena compañía"],
                 ["10:00 PM", "Que siga la fiesta", "Baile, música y hora loca"],
                 ["2:00 AM", "Hasta la próxima", "Despedida"],

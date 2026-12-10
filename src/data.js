@@ -138,7 +138,6 @@ export const PROJECTS = {
       ]},
       { id: "ne5", title: "Cotizaciones de Impresión", emoji: "🖨️", deadline: "Oct–Nov 2026", urgency: "high", clientVisible: false, tasks: [
         { id: "ne5a", name: "Cotización set de invitación", note: "110 sets · cotton/lino 350g" },
-        { id: "ne5b", name: "Cotización abanicos", note: "Imprenta especializada · 220 unidades" },
         { id: "ne5c", name: "Cotización servilletas", note: "300 unidades · airlaid y tela" },
         { id: "ne5d", name: "Cotización pista de baile", note: "Empresa gran formato · vinilo antideslizante" },
         { id: "ne5e", name: "Cotización temporal tattoos", note: "100 unidades" },

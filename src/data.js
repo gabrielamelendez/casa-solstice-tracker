@@ -111,8 +111,7 @@ export const PROJECTS = {
         { id: "ne3l", name: "Página web + portal de RSVP", note: "Sigue el estilo de la invitación" },
       ]},
       { id: "ne8", title: "Clásico europeo tropical", clientTitle: "Ceremonia y cóctel · clásico europeo tropical", emoji: "🌿", deadline: "Ene–Feb 2027", urgency: "normal", clientVisible: true, tasks: [
-        { id: "ne3c", name: "Abanicos — diseño ambas caras", note: "220 unidades · 9×9 pulg." },
-        { id: "ne8a", name: "Faja tipo belly band personalizada", note: "Ceremonia" },
+        { id: "ne8a", name: "Faja tipo belly band personalizada para los abanicos", note: "Ceremonia" },
         { id: "ne8b", name: "Libro o tarjetas de votos", note: "Ceremonia" },
         { id: "ne8c", name: "Sign \"En memoria de\"", note: "Ceremonia" },
         { id: "ne8d", name: "Welcome sign", note: "Definir la propuesta para la pared señalada" },

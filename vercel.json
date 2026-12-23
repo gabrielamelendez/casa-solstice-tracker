@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/selvara/suite",
+      "destination": "/assets/selvara/suite/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

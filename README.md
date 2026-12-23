@@ -7,6 +7,8 @@ React + Vite + Tailwind + Supabase.
 - `/<cliente>/invitados` — **Lista de invitados** (la editan los novios)
 - `/<cliente>/mesas` — **Organizador de mesas**
 - `/<cliente>/rsvp` — **Link público de RSVP** para los invitados
+- `/selvara/suite` — maqueta 3D de las invitaciones de Nicole & Eduardo (página estática en
+  `public/assets/selvara/suite`, sin enlace desde el tracker ni el portal)
 
 Clientes: `lynette-eduardo`, `selvara`, `sarah-juan`, y `plantilla` (portal de muestra
 con botones para cargar invitados y mesas de ejemplo).
